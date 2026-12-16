@@ -6,7 +6,13 @@ dark (`brutalist-dark`) versions. It is a port of
 for Emacs. There is also a
 [VS Code version](https://github.com/wjlroe/vscode-brutalist).
 
-![Screenshot](https://raw.githubusercontent.com/wjlroe/brutalist.vim/d11ee1bcce86591c2e363c16eee19ac6310bce43/screenshot-vim-brutalist.vim.png)
+## Brutalist
+
+![Vim with the brutalist theme](screenshot.png)
+
+## Brutalist Dark
+
+![Vim with the brutalist-dark theme](screenshot-dark.png)
 
 ## Installation
 
@@ -47,3 +53,11 @@ If your terminal supports 24-bit color, add `set termguicolors` before the
 256 colors.
 
 Italic and underlined text appear only in GUI Vim. Terminals show bold text only.
+
+## Updating the screenshots
+
+Run `scripts/screenshot.sh`. It needs
+[ttyd](https://formulae.brew.sh/formula/ttyd) and
+[playwright-cli](https://formulae.brew.sh/formula/playwright-cli). It runs Vim
+with [scripts/sample.c](scripts/sample.c) open, and writes `screenshot.png` and
+`screenshot-dark.png`.
