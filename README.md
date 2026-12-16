@@ -61,3 +61,8 @@ Run `scripts/screenshot.sh`. It needs
 [playwright-cli](https://formulae.brew.sh/formula/playwright-cli). It runs Vim
 with [scripts/sample.c](scripts/sample.c) open, and writes `screenshot.png` and
 `screenshot-dark.png`.
+
+## License
+
+GPL version 3 or later, the same as the Emacs theme that this one is based on.
+See [LICENSE](LICENSE).
