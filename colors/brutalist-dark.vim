@@ -1,3 +1,9 @@
+" Copyright (C) 2013-2016 Marian Schubert
+" Copyright (C) 2018-2023 Gergely Nagy
+" Copyright (C) 2019-2026 William Roe
+" SPDX-License-Identifier: GPL-3.0-or-later
+" Based on https://git.madhouse-project.org/algernon/brutalist-theme.el
+
 set background=dark
 highlight clear
 if exists("syntax_on")
